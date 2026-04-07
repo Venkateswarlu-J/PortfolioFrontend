@@ -10,7 +10,7 @@ target/
 *.jar
 *.war
 
-#Logs
+#Logsa
 *.log
 logs/
 

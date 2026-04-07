@@ -11,8 +11,10 @@ import './App.css';
 function App() {
   const [viewerCount, setViewerCount] = useState(null);
 
+  const API = process.env.VITE_API_URL;
+
   useEffect(() => {
-    fetch('/api/visitors/count', { method: 'POST' })
+    fetch(`${API}/api/visitors/count`, { method: 'POST' })
       .then(res => res.json())
       .then(data => setViewerCount(data.count))
       .catch(() => setViewerCount(null));
